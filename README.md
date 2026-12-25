@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-lvr-map/"><img src="docs/cover.webp" alt="實價登錄地圖：這一帶賣多少，打開地圖就知道" width="100%"></a></p>
+
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-lvr-map/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-2c7a3f?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Interactive map of Taiwan's open real-price registry with filters, medians and CSV export.</sub></p>
+<!-- 門面結束 -->
+
 # tw-lvr-map｜實價登錄地圖
 
 把內政部「實價登錄」開放資料畫成**互動地圖**：一眼看出哪裡成交、多少錢，還能篩選、算中位數、匯出 Excel。
@@ -16,6 +24,14 @@
 > 實價登錄為政府公開資料的整理與視覺化，原則上僅供行情參考；個案價格受樓層、屋況、車位與交易條件影響，不構成估價或投資建議。
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
